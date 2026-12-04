@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tableau de bord – My Budget</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="topbar">
+    <a class="brand" href="index.html">My Budget</a>
+    <nav class="nav">
+      <a href="index.html" aria-current="page">Tableau de bord</a>
+      <a href="transactions.html">Transactions</a>
+      <a href="ajouter.html">Ajouter</a>
+    </nav>
+    <div class="session">
+      <span id="nom-utilisateur" class="who">Utilisateur</span>
+      <button id="btn-deconnexion" class="btn btn-light btn-small" type="button">Se déconnecter</button>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <section class="balance">
+      <div>
+        <p class="label">Solde disponible</p>
+        <p id="solde" class="balance-amount pos">0,00 DT</p>
+      </div>
+      <dl class="balance-detail">
+        <div>
+          <dt>Revenus</dt>
+          <dd id="total-revenus" class="pos">0,00 DT</dd>
+        </div>
+        <div>
+          <dt>Dépenses</dt>
+          <dd id="total-depenses" class="neg">0,00 DT</dd>
+        </div>
+      </dl>
+    </section>
+
+    <section>
+      <div class="toolbar">
+        <h2>Dernières transactions</h2>
+        <a class="btn" href="ajouter.html">Ajouter une transaction</a>
+      </div>
+
+      <p id="vide" class="card empty">
+        Aucune transaction pour le moment. Ajoutez votre première dépense ou votre premier revenu.
+      </p>
+
+      <div class="card table-wrap">
+        <table class="ledger">
+          <thead>
+            <tr>
+              <th>Date</th>
+              <th>Description</th>
+              <th>Catégorie</th>
+              <th class="num">Montant</th>
+            </tr>
+          </thead>
+          <tbody id="liste-recentes">
+            <!-- Lignes ajoutées par JavaScript -->
+          </tbody>
+        </table>
+      </div>
+
+      <p class="more"><a href="transactions.html">Voir toutes les transactions</a></p>
+    </section>
+
+  </main>
+
+  <footer class="footer"><p>My Budget – Projet de gestion de projet Scrum</p></footer>
+  <script src="script.js"></script>
+</body>
+</html>

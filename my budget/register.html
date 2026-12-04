@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Inscription – My Budget</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="auth-page">
+
+  <main class="card auth">
+    <h1 class="brand-title">Créer un compte</h1>
+    <p class="muted">Quelques secondes suffisent pour commencer à suivre votre budget.</p>
+
+    <p id="message" class="alert alert-error" hidden></p>
+
+    <form id="form-inscription" class="form">
+      <div class="field">
+        <label for="nom">Nom d'utilisateur (3 caractères minimum)</label>
+        <input id="nom" type="text" minlength="3" autocomplete="username" required>
+      </div>
+      <div class="field">
+        <label for="mdp">Mot de passe (6 caractères minimum)</label>
+        <input id="mdp" type="password" minlength="6" autocomplete="new-password" required>
+      </div>
+      <div class="field">
+        <label for="mdp2">Confirmer le mot de passe</label>
+        <input id="mdp2" type="password" minlength="6" autocomplete="new-password" required>
+      </div>
+      <button type="submit" class="btn btn-block">Créer mon compte</button>
+    </form>
+
+    <p class="muted center">Déjà inscrit ? <a href="login.html">Se connecter</a></p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

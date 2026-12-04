@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Catégories – My Budget</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="topbar topbar-admin">
+    <a class="brand" href="admin.html">My Budget</a>
+    <nav class="nav">
+      <a href="admin.html">Tableau de bord</a>
+      <a href="admin-utilisateurs.html">Utilisateurs</a>
+      <a href="admin-categories.html" aria-current="page">Catégories</a>
+    </nav>
+    <div class="session">
+      <span class="tag tag-admin">Administrateur</span>
+      <span id="nom-utilisateur" class="who">admin</span>
+      <button id="btn-deconnexion" class="btn btn-light btn-small" type="button">Se déconnecter</button>
+    </div>
+  </header>
+
+  <main class="container narrow">
+
+    <h1>Catégories</h1>
+
+    <p id="message" class="alert alert-error" hidden></p>
+
+    <form id="form-categorie" class="card inline-form">
+      <div class="field grow">
+        <label for="nom-categorie">Nouvelle catégorie</label>
+        <input id="nom-categorie" type="text" maxlength="40" required>
+      </div>
+      <button type="submit" class="btn">Ajouter</button>
+    </form>
+
+    <div class="card table-wrap">
+      <table class="ledger">
+        <thead>
+          <tr>
+            <th>Nom</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody id="liste-categories">
+          <!-- Lignes ajoutées par JavaScript -->
+        </tbody>
+      </table>
+    </div>
+
+  </main>
+
+  <footer class="footer"><p>My Budget – Espace administrateur</p></footer>
+  <script src="script.js"></script>
+</body>
+</html>

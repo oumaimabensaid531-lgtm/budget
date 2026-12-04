@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Transaction – My Budget</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="topbar">
+    <a class="brand" href="index.html">My Budget</a>
+    <nav class="nav">
+      <a href="index.html">Tableau de bord</a>
+      <a href="transactions.html">Transactions</a>
+      <a href="ajouter.html" aria-current="page">Ajouter</a>
+    </nav>
+    <div class="session">
+      <span id="nom-utilisateur" class="who">Utilisateur</span>
+      <button id="btn-deconnexion" class="btn btn-light btn-small" type="button">Se déconnecter</button>
+    </div>
+  </header>
+
+  <main class="container narrow">
+
+    <h1 id="titre-formulaire">Ajouter une transaction</h1>
+
+    <p id="message" class="alert alert-error" hidden></p>
+
+    <form id="form-transaction" class="card form">
+
+      <div class="field">
+        <label for="type">Type</label>
+        <select id="type">
+          <option value="depense">Dépense</option>
+          <option value="revenu">Revenu</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <label for="montant">Montant (DT)</label>
+        <input id="montant" type="number" step="0.01" min="0.01" required>
+      </div>
+
+      <div class="field">
+        <label for="description">Description</label>
+        <input id="description" type="text" maxlength="60" required>
+      </div>
+
+      <div class="field">
+        <label for="date">Date</label>
+        <input id="date" type="date" required>
+      </div>
+
+      <div class="field">
+        <label for="categorie">Catégorie</label>
+        <select id="categorie">
+          <!-- Catégories chargées par JavaScript (gérées par l'administrateur) -->
+          <option>Salaire</option>
+          <option>Alimentation</option>
+          <option>Transport</option>
+        </select>
+      </div>
+
+      <div class="form-actions">
+        <button id="btn-enregistrer" type="submit" class="btn">Ajouter</button>
+        <a class="btn btn-light" href="transactions.html">Annuler</a>
+      </div>
+    </form>
+
+  </main>
+
+  <footer class="footer"><p>My Budget – Projet de gestion de projet Scrum</p></footer>
+  <script src="script.js"></script>
+</body>
+</html>

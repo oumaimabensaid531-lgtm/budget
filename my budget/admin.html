@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Administration – My Budget</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="topbar topbar-admin">
+    <a class="brand" href="admin.html">My Budget</a>
+    <nav class="nav">
+      <a href="admin.html" aria-current="page">Tableau de bord</a>
+     <a href="admin-utilisateur.html">Utilisateurs</a>
+<a href="admin-categorie.html">Catégories</a>
+    </nav>
+    <div class="session">
+      <span class="tag tag-admin">Administrateur</span>
+      <span id="nom-utilisateur" class="who">admin</span>
+      <button id="btn-deconnexion" class="btn btn-light btn-small" type="button">Se déconnecter</button>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <h1>Tableau de bord administrateur</h1>
+
+    <section class="stats">
+      <div class="card stat">
+        <p class="label">Comptes utilisateurs</p>
+        <p id="stat-utilisateurs" class="stat-value">0</p>
+      </div>
+      <div class="card stat">
+        <p class="label">Transactions enregistrées</p>
+        <p id="stat-transactions" class="stat-value">0</p>
+      </div>
+      <div class="card stat">
+        <p class="label">Catégories</p>
+        <p id="stat-categories" class="stat-value">0</p>
+      </div>
+    </section>
+
+    <section class="shortcuts">
+  <a class="card shortcut" href="admin-utilisateur.html">
+    <h2>Gérer les utilisateurs</h2>
+    <p class="muted">Consulter les comptes, bloquer ou supprimer un utilisateur.</p>
+  </a>
+
+  <a class="card shortcut" href="admin-categorie.html">
+    <h2>Gérer les catégories</h2>
+    <p class="muted">Ajouter ou supprimer les catégories proposées aux utilisateurs.</p>
+  </a>
+</section>
+
+  </main>
+
+  <footer class="footer"><p>My Budget – Espace administrateur</p></footer>
+  <script src="script.js"></script>
+</body>
+</html>
